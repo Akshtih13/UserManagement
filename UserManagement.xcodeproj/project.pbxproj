@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A05E35662F583A79005FC4C5 /* SDWebImageSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = A05E35652F583A79005FC4C5 /* SDWebImageSwiftUI */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		A0EAE93F2F574DCF005F6B05 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A05E35662F583A79005FC4C5 /* SDWebImageSwiftUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +117,7 @@
 			);
 			name = UserManagement;
 			packageProductDependencies = (
+				A05E35652F583A79005FC4C5 /* SDWebImageSwiftUI */,
 			);
 			productName = UserManagement;
 			productReference = A0EAE9312F574DCE005F6B05 /* UserManagement.app */;
@@ -195,6 +201,9 @@
 			);
 			mainGroup = A0EAE9282F574DCE005F6B05;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A05E35642F583A79005FC4C5 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A0EAE9322F574DCE005F6B05 /* Products */;
 			projectDirPath = "";
@@ -570,6 +579,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A05E35642F583A79005FC4C5 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImageSwiftUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.1.4;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A05E35652F583A79005FC4C5 /* SDWebImageSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A05E35642F583A79005FC4C5 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */;
+			productName = SDWebImageSwiftUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A0EAE9292F574DCE005F6B05 /* Project object */;
 }

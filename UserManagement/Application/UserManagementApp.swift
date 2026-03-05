@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct UserManagementApp: App {
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavigationStack {
+                UserList(viewModel: UserListViewModel(usercase: DefaultUserManagementUsecase()))
+            }
         }
     }
 }
